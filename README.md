@@ -1,2 +1,2 @@
 # LT2-Calculator-Application
-A .exe version of the LT2 Calculator website.
+The .exe version of the LT2 Calculator will be stored here.
