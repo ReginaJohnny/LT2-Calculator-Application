@@ -1,6 +1,6 @@
 # HOW TO DOWNLOAD
 
-
+![test](https://github.com/ReginaJohnny/LT2-Calculator-Application/blob/main/HOWTODOWNLOAD.png)
 
 
 
