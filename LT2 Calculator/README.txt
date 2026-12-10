@@ -39,7 +39,7 @@ This section is used for adding plank prices together. Press the green "+" butto
 get added together here. Press the red "C" button to clear the result.
 
 -Section 3 [Tree list]
-Trees and any custom trees you add will be listed here, along with their unit price, and their calcualted price (green number).
+Trees and any custom trees you add will be listed here, along with their unit price, and their calculated price (green number).
 As mentioned in section 2, the green "+" button adds the price to section 2 for easy addition.
 
 Drag the scrollbar or mousewheel to scroll up/down in the list. Note that mousewheel occasionally breaks, and I have no idea why,
