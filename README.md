@@ -2,6 +2,7 @@
 
 ![Image showing you how to download the program. Click on the green "Code" button in the corner, then click "Download zip".](https://github.com/ReginaJohnny/LT2-Calculator-Application/blob/main/HOWTODOWNLOAD.png)
 This downloads everything, you can delete everything aside from the folder you want to keep.
+Alternatively, click on the latest release to the side and download the .zip, this will only download the programs.
 
 
 # LT2-Calculator-Application
